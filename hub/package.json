@@ -2,5 +2,6 @@
   "name": "govee-matter",
   "private": true,
   "type": "module",
+  "scripts": { "test": "node --test" },
   "dependencies": { "@matter/main": "^0.18.1" }
 }
