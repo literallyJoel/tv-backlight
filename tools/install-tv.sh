@@ -79,7 +79,7 @@ bound() {
 }
 
 sleep 3
-for attempt in 1 2 3 4 5; do
+for _ in 1 2 3 4 5; do
   enable_service
   for _ in 1 2 3 4 5; do
     if bound; then echo "Installed; Backlight service is running."; exit 0; fi
