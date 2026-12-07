@@ -1,0 +1,10 @@
+<?xml version="1.0" standalone='no'?>
+<!DOCTYPE service-group SYSTEM "avahi-service.dtd">
+<!-- Lets the TV app find the hub's client API (docs/hub-protocol.md). A template: install.sh sets the port and installs it in /etc/avahi/services/. -->
+<service-group>
+  <name replace-wildcards="yes">TV Backlight hub on %h</name>
+  <service>
+    <type>_tvbacklight-hub._tcp</type>
+    <port>@PORT@</port>
+  </service>
+</service-group>

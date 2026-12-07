@@ -1,0 +1,6 @@
+{
+  "name": "govee-matter",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@matter/main": "^0.18.1" }
+}

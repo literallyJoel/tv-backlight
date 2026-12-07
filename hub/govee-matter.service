@@ -1,0 +1,20 @@
+# A template: install.sh fills in the @...@ values and installs it in /etc/systemd/system/.
+[Unit]
+Description=Govee light as a Matter device for Google Home
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=@USER@
+WorkingDirectory=@DIR@
+Environment=MATTER_STORAGE_PATH=@DIR@/storage
+Environment=MATTER_LOG_LEVEL=notice
+EnvironmentFile=@DIR@/hub.env
+# The heap limit keeps it small enough to share a Raspberry Pi Zero with other services.
+ExecStart=@NODE@ --max-old-space-size=96 govee-matter.js
+Restart=always
+RestartSec=10
+Nice=5
+
+[Install]
+WantedBy=multi-user.target
