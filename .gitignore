@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+ble.log
+
+# The hub's npm dependencies
+node_modules/
+
+# Local settings (see .env.example and hub/hub.env.example)
+.env
+hub/hub.env
+
+# Release signing (see README "Release signing"): never commit keys or their passwords
+keystore.properties
+*.jks
+*.keystore
