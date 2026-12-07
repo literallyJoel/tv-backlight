@@ -179,9 +179,14 @@ The token is kept in the app's private preferences and is never logged. The code
 
 ## CI
 
-GitHub Actions runs the app's unit tests and debug build when the app or its Gradle build changes, and
-keeps the test report and APK as artifacts. It runs the hub's tests when `hub/` changes.
-It runs [ShellCheck](https://www.shellcheck.net) on the shell scripts when any of them change.
+Every pull request to `main` runs four checks, and all four must pass before it can merge:
+
+- **App tests:** the app's unit tests. The test report is kept as an artifact.
+- **App build:** the debug build. The APK is kept as an artifact.
+- **Hub tests:** the hub's tests.
+- **ShellCheck:** [ShellCheck](https://www.shellcheck.net) on every shell script.
+
+`main` takes changes only through pull requests, with an approving review from a code owner (`.github/CODEOWNERS`).
 
 ## License
 
