@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bandstand (light): generated from src/palette.mjs in the bandstand repo. Do not edit by hand. -->
+<resources>
+    <color name="bandstand_background">#FFF8E9CC</color>
+    <color name="bandstand_foreground">#FF332235</color>
+    <color name="bandstand_card">#FFFFF6E4</color>
+    <color name="bandstand_card_foreground">#FF332235</color>
+    <color name="bandstand_popover">#FFFFF4DC</color>
+    <color name="bandstand_popover_foreground">#FF332235</color>
+    <color name="bandstand_primary">#FFF47745</color>
+    <color name="bandstand_primary_foreground">#FF2B1B28</color>
+    <color name="bandstand_secondary">#FFF7D172</color>
+    <color name="bandstand_secondary_foreground">#FF382532</color>
+    <color name="bandstand_muted">#FFECDFC4</color>
+    <color name="bandstand_muted_foreground">#FF635063</color>
+    <color name="bandstand_accent">#FFF5C0B8</color>
+    <color name="bandstand_accent_foreground">#FF382532</color>
+    <color name="bandstand_destructive">#FFA62D35</color>
+    <color name="bandstand_border">#FFB9A386</color>
+    <color name="bandstand_grid_line">#FFB9A386</color>
+    <color name="bandstand_input">#FFAD947E</color>
+    <color name="bandstand_ring">#FF6C365F</color>
+    <color name="bandstand_outline">#FF523647</color>
+    <color name="bandstand_shadow">#FF78505E</color>
+    <color name="bandstand_link">#FF9A342C</color>
+    <color name="bandstand_hero">#FFF8D8AB</color>
+    <color name="bandstand_panel_alt">#FFF1E3B1</color>
+    <color name="bandstand_sun">#FFF9BF54</color>
+    <color name="bandstand_orange">#FFEF7843</color>
+    <color name="bandstand_pink">#FFE99AAC</color>
+    <color name="bandstand_teal">#FF7ABEB0</color>
+    <color name="bandstand_purple">#FFB9A0D9</color>
+    <color name="bandstand_readout">#FF3C2A42</color>
+    <color name="bandstand_readout_ink">#FFFFF0CF</color>
+    <color name="bandstand_positive">#FF226552</color>
+    <color name="bandstand_positive_fill">#FFD5E9D8</color>
+    <color name="bandstand_ink">#FF311B2B</color>
+    <color name="bandstand_ink_outline">#FF523647</color>
+    <color name="bandstand_ink_paper">#FFFFF1D4</color>
+</resources>

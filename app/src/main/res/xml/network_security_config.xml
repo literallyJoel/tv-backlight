@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Cleartext is allowed because the hub is a plain-HTTP service at a LAN address, which a domain-config can't
+  match (it needs a hostname). The app only speaks HTTP to the hub; GitHub update traffic uses explicit https:// URLs.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Backlight</string>
+    <string name="service_label">Backlight remote buttons</string>
+    <string name="service_description">Lets the remote\'s colour buttons control your backlight from any app, shows the light controls on screen, and turns the light off and on with the TV. It only listens for the buttons you set up and doesn\'t read anything on screen.</string>
+</resources>
